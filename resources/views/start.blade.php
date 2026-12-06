@@ -5,15 +5,15 @@
 		<meta charset="UTF-8">
 		<meta name="viewport" content="width=device-width, initial-scale=1.0">
 		<meta http-equiv="X-UA-Compatible" content="ie=edge">
-		<title>DuLeCord</title>
+		<link rel="icon" type="image/svg+xml" href="{{ asset('dulevibecord-mark.svg') }}">
+		<title>DuLeVibeCord</title>
 		@vite("resources/css/bs5.css")
 		@vite("resources/css/start.css")
 	</head>
 
 	<body class="main-theme">
 		<header>
-			<h1>Welcome To
-				<span style="color: green">Du</span><span style="color: blue">Le</span>Cord</h1>
+			<h1>Welcome To DuLeVibeCord</h1>
 		</header>
 		<main>
 			<div class="buttons">
@@ -102,4 +102,3 @@
 
 </html>
 @dd($errors);
-

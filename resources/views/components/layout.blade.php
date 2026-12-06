@@ -1,21 +1,17 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ru">
 
 	<head>
 		<meta charset="UTF-8">
 		<meta name="viewport" content="width=device-width, initial-scale=1.0">
-		<meta http-equiv="X-UA-Compatible" content="ie=edge">
-		<title>DuLeCord</title>
-		@vite("resources/css/bs5.css")
-		@vite("resources/css/main.css")
+		<meta name="theme-color" content="#10131d">
+		<link rel="icon" type="image/svg+xml" href="{{ asset('dulevibecord-mark.svg') }}">
+		<title>@yield('title', 'DuLeVibeCord')</title>
+		@vite(["resources/css/messenger.css", "resources/js/app.js"])
 	</head>
 
-	<body class="default-theme pc-only">
-		{{-- For layout work  --}}
-	{{ $slot }}
-		@vite("resources/js/bs5.js")
-		@vite("resources/js/main.js")
+	<body class="@yield('body-class', 'app-shell')">
+		{{ $slot }}
 	</body>
 
 </html>
-

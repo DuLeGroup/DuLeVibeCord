@@ -1,8 +1,8 @@
 {
     "$schema": "https://getcomposer.org/schema.json",
-    "name": "laravel/laravel",
+    "name": "dulevibecord/dulevibecord",
     "type": "project",
-    "description": "The skeleton application for the Laravel framework.",
+    "description": "DuLeVibeCord is an open source messenger for simple, comfortable conversations with friends.",
     "keywords": ["laravel", "framework"],
     "license": "MIT",
     "require": {
