@@ -1,0 +1,31 @@
+body{
+    font-family: Arial,system-ui, -apple-system, inherit, Helvetica, sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    font-style: normal;
+    cursor: auto;
+    width: 100vw;
+    height: 100vh;
+    overflow: hidden;
+    display: flex;
+}
+
+.default-theme{
+    background: #0F1335;
+    background: linear-gradient(180deg, rgba(15, 19, 53, 1) 16%, rgba(26, 37, 137, 1) 100%);
+    color: white;
+}
+.grape-theme{
+    background: #35155D;
+    background: linear-gradient(90deg, rgba(53, 21, 93, 1) 0%, rgba(37, 15, 65, 1) 100%);
+    color: white;
+}
+.dark-theme{
+    background: #222222;
+    background: linear-gradient(90deg, rgba(34, 34, 34, 1) 0%, rgba(17, 17, 17, 1) 100%);
+    color: white;
+}
+.aqua-theme{
+    background: #3469CF;
+    background: linear-gradient(90deg, rgba(52, 105, 207, 1) 0%, rgba(0, 255, 224, 1) 100%);
+}

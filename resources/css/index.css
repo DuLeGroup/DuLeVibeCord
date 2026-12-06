@@ -1,0 +1,181 @@
+img{
+    height: 100px;
+    border: blue solid 1px !important;
+}
+@media (min-width: 1255px) {
+    .pc-only{
+        width: 100vw;
+        height: 100vh;
+        display: flex;
+    }
+    :root{
+        --header-height: 10vh;
+        --main-width: 70vw;
+        --column-width: calc(100vw/16);
+        /* Sum of these three MUST (^- this number) be 16 */
+        --colums-friends: 4;
+        --colums-main: 7;
+        --columns-about: 5;
+
+        --height-message-area: 90%;
+    }
+    .mobile-only{
+        display: hidden !important;
+    }
+    header{
+        height: var(--header-height);
+        background-color: #00000030; /* 30% transparent black */
+    }
+    section, main{
+        padding: 0 !important;
+    }
+
+    #friends-section{
+        width: calc( var(--column-width)*var(--colums-friends) );
+    }
+    #friends{
+        padding-top: 20px;
+        padding-left: 20px;
+        overflow: auto;
+        height: calc(100vh - var(--header-height)) !important;
+    }
+    .friend{
+        display: flex;
+        align-items: center;
+        /* height = 2.5 * font-size */
+        /* font-size = font-size/2.5 */
+        font-size: 1.5rem;
+        height: 3.75rem;
+        cursor: pointer;
+
+        border: 0;
+        border-top-left-radius: 1.5rem;
+        border-bottom-left-radius: 1.5rem;
+        border-top-right-radius: 8px;
+        border-bottom-right-radius: 8px;
+
+        padding: 0;
+        padding-block: 0.75rem;
+        padding-left: 0.75rem;
+
+        background-color: #00000030;
+
+        box-shadow: 
+            0 4px 8px rgba(0, 0, 0, 0.2),
+            inset 0 2px 4px rgba(0, 0, 0, 0.1);;
+    }
+    .friend-avatar{
+        aspect-ratio: 1/1;
+        width: 2.6rem;
+        height: auto;
+        border-radius: 50%;
+        border: 0;
+    }
+    .friend-name{
+        margin-left: 5px;
+    }
+
+    #intercultor-header{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding-block:10px;
+        height: var(--header-height);
+        font-size: 35px;
+    }
+
+    .header-intercultor-avatar{
+        margin-right: 10px;
+        
+        aspect-ratio: 1/1;
+        height: 100%;
+        border-radius: 50%;
+        border: 0;
+    }
+
+    #main_area{
+        height: calc( 100vh - var(--header-height) );
+        display: flex;
+        flex-direction: column;
+    }
+
+    #message-area{
+        height: var(--height-message-area);
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        overflow: scroll;
+        scrollbar-color: #00000050 #00000025;
+        scrollbar-width: 0px;
+    }
+    @supports selector(::-webkit-scrollbar) {
+        #message-area::-webkit-scrollbar-thumb {
+            background: #333333;
+        }
+        #message-area::-webkit-scrollbar-track {
+            background: #33333350;
+        }
+        #message-area::-webkit-scrollbar {
+            max-width: 5px;
+            max-height: 100%;
+        }
+    }
+
+    .message{
+        display: flex;
+        align-items: center;
+        max-width: 80%;
+        width: max-content;
+        height: min-content;
+        margin-block: 1rem;
+        margin-inline: 2rem;
+        padding-block: 1rem;
+    }
+
+    .interluctors-message{
+        align-self: flex-end;
+        flex-direction: row-reverse;
+    }
+
+    .message-avatar{
+        position: relative;
+        top: 1rem;
+        aspect-ratio: 1/1;
+        width: 4rem;
+        height: auto;
+        border: 0;
+        border-radius: 50%;
+    }
+
+    .message-body{
+        font-size: 1.2rem;
+        padding-inline: 1rem;
+        padding-block: 0.5rem;
+        background-color: #00000046;
+        border: 0;
+        border-radius: 2rem;
+    }
+    #input-area{
+        min-height: calc(100% - var(--height-message-area));
+        display: flex;
+        align-items: end;
+        background-color: #fff;
+    }
+    #input-line{
+        background-color: #000000ac;
+
+        box-shadow: 
+            0 4px 8px rgba(0, 0, 0, 0.2),
+            inset 0 2px 4px rgba(0, 0, 0, 0.1);
+    }
+
+
+    #about-section{
+        width: calc(var(--columns-about)*var(--column-width));
+    }
+}
+@media (max-width: 1254px) {
+    .pc-only{
+        display: hidden !important;
+    }
+}
